@@ -1,0 +1,28 @@
+spring:
+  application:
+    name: data-provider
+  data:
+    mongodb:
+      database: data-provider
+  r2dbc:
+    url: r2dbc:h2:mem:///reactive_jdbc_demo;DB_CLOSE_DELAY=-1;DB_CLOSE_ON_EXIT=FALSE
+    username: sa
+    password:
+
+de:
+  flapdoodle:
+    mongodb:
+      embedded:
+        version: 7.0.5
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info
+  endpoint:
+    health:
+      show-details: always
+
+server:
+  port: 8080
