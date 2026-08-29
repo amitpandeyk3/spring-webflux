@@ -1,6 +1,7 @@
 # Data Provider
 
 Reactive Spring Boot data-provider service using WebFlux, Reactive MongoDB, embedded MongoDB for local runs, and R2DBC H2 as the reactive alternative to blocking JDBC.
+Front end is in react with react-redux and react-router
 
 ## Run Backend
 
